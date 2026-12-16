@@ -7,6 +7,7 @@ import dev.lindmanbassi.nuzroll.service.EncontroService;
 import dev.lindmanbassi.nuzroll.service.JogoService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
+import org.springdoc.core.annotations.ParameterObject;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -33,7 +34,7 @@ public class AreaController {
     @GetMapping("/{areaId}/encontros")
     public ResponseEntity<ListaEncontrosResponse> listarEncontros(@PathVariable String jogo,
                                                                   @PathVariable String areaId,
-                                                                  @Valid @ModelAttribute FiltroEncontrosRequest filtro) {
+                                                                  @Valid @ParameterObject @ModelAttribute FiltroEncontrosRequest filtro) {
 
         var lista = encontroService.listar(jogo, areaId, filtro.toFiltro());
         return ResponseEntity.ok(ListaEncontrosResponse.from(lista));

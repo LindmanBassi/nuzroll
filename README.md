@@ -4,8 +4,11 @@
 ![Java 21](https://img.shields.io/badge/Java-21-007396?logo=openjdk&logoColor=white)
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?logo=springboot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-deploy-2496ED?logo=docker&logoColor=white)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE)
 
-**🌐 [Abrir o Nuzroll](https://nuzroll.lindmandev.com)**
+**🌐 [Abrir o Nuzroll](https://nuzroll.lindmandev.com)** · **📘 [Documentação da API (Swagger)](https://nuzroll.lindmandev.com/swagger-ui/index.html)**
+
+<p align="center"><img src="imagens/roleta-girando.gif" alt="Roleta do Nuzroll girando e sorteando um Pokémon" width="360"></p>
 
 O **Nuzroll** é um site que sorteia qual Pokémon capturar em cada área de **Pokémon Sword/Shield** e **Scarlet/Violet**, para quem joga **Nuzlocke**. Nos jogos atuais os Pokémon ficam visíveis no mapa, então a regra clássica do "primeiro encontro da rota" perdeu a aleatoriedade. O Nuzroll devolve essa aleatoriedade com uma roleta em que cada fatia tem o tamanho da chance real de encontrar aquele Pokémon.
 
@@ -40,6 +43,7 @@ O backend é em **Java 21 e Spring Boot**: os dados de encontros de cada jogo s�
 - [x] Cidades, presentes, trocas, fósseis, estáticos e Pokémon fixos do Sword/Shield
 - [x] Scarlet e Violet (jogo base)
 - [x] API REST com tratamento global de erros em `ProblemDetail`
+- [x] Documentação da API com Swagger (OpenAPI)
 - [x] Frontend com roleta animada em canvas
 - [x] Testes unitários e de integração com MockMvc
 - [x] CI com GitHub Actions
@@ -86,7 +90,7 @@ A lista sai em ordem decrescente de chance e, no empate, pelo nome. Presentes, t
 
 ## 🔌 API
 
-O prefixo é por jogo: `swsh` (Sword/Shield) ou `sv` (Scarlet/Violet). Cada jogo é um arquivo de dados no mesmo formato.
+O prefixo é por jogo: `swsh` (Sword/Shield) ou `sv` (Scarlet/Violet). Cada jogo é um arquivo de dados no mesmo formato. A documentação interativa fica em [`/swagger-ui/index.html`](https://nuzroll.lindmandev.com/swagger-ui/index.html), onde dá para testar cada endpoint pelo navegador.
 
 | Método | Rota | Descrição |
 |--------|------|-----------|
@@ -173,7 +177,7 @@ API REST no padrão MVC, com pacotes por camada:
 
 ```
 dev.lindmanbassi.nuzroll
-├── config/        → gerador aleatório e cache dos arquivos estáticos
+├── config/        → gerador aleatório, cache dos arquivos estáticos e documentação OpenAPI
 ├── controller/    → endpoints REST
 ├── service/       → jogos (JogoService), regra do sorteio (EncontroService) e sorteio (SorteioService)
 ├── repository/    → leitura do JSON no startup e dados em memória
@@ -195,7 +199,7 @@ dev.lindmanbassi.nuzroll
 - **Regra do sorteio:** o exemplo da Rota 1, a pradaria da South Province (Area One), a Pokémon League, Apple Hills e o ovo do Jacq nas DLCs do Scarlet/Violet, Warm-Up Tunnel, Path to the Peak e Crown Shrine nas DLCs do Sword/Shield, probabilidades somando 1 em todas as combinações de jogo, área, versão, clima, lugar, tipos de encontro e modo, exclusivos de versão nos dois jogos, restrição por clima e por horário, tipos de encontro efetivos, filtro de lugar, faixa de nível e modo simples
 - **Sorteio:** resultado determinístico com gerador fixo e, em 100 mil sorteios, frequência de cada Pokémon próxima da sua chance
 - **API:** os quatro endpoints com MockMvc, incluindo os casos de `400`, `404` e `422`
-- **Configuração:** cache dos estáticos e health check
+- **Configuração:** cache dos estáticos, health check e documentação OpenAPI (os filtros de encontros aparecem como parâmetros separados)
 - Padrão: `@Nested` por método, `@DisplayName` em português e estrutura Arrange / Act / Assert
 
 ```bash
@@ -210,6 +214,7 @@ dev.lindmanbassi.nuzroll
 - Spring Boot 4 (Web MVC, Validation, Actuator)
 - Jackson 3
 - Lombok
+- springdoc-openapi (Swagger UI)
 - JUnit 5, Mockito e MockMvc
 - HTML, CSS e JavaScript puro (canvas)
 - Maven
@@ -282,6 +287,12 @@ docker compose pull && docker compose up -d
 - Ficaram de fora os encontros por curry, os Max Raids, os surtos (mass outbreaks), as Tera Raids, os lendários das Dynamax Adventures e o que só vem depois da história de cada DLC
 
 Pokémon e nomes relacionados são marcas da Nintendo, Game Freak e The Pokémon Company. Este é um site de fã, sem fins lucrativos.
+
+---
+
+## 📄 Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE). Os dados de encontros e os ícones vêm das fontes listadas acima e seguem os termos delas.
 
 ---
 
