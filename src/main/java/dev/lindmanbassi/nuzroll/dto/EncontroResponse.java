@@ -4,26 +4,35 @@ import dev.lindmanbassi.nuzroll.domain.EncontroPossivel;
 import dev.lindmanbassi.nuzroll.domain.enums.Clima;
 import dev.lindmanbassi.nuzroll.domain.enums.Metodo;
 
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.function.UnaryOperator;
+import java.util.stream.Collectors;
 
 public record EncontroResponse(String especie, String nome, int dex, List<String> tipos, int indiceSprite,
                                double probabilidade, Set<Metodo> metodos, Set<Clima> climas, Set<String> lugares,
                                String nivel, Set<String> notas) {
 
-    public static EncontroResponse from(EncontroPossivel encontro) {
+    public static EncontroResponse from(EncontroPossivel encontro, UnaryOperator<String> traduzir) {
         var especie = encontro.especie();
         return new EncontroResponse(
                 especie.id(),
-                especie.nome(),
+                traduzir.apply(especie.nome()),
                 especie.dex(),
                 especie.tipos(),
                 especie.indiceSprite(),
                 encontro.probabilidade(),
                 encontro.metodos(),
                 encontro.climas(),
-                encontro.lugares(),
+                traduzirTodos(encontro.lugares(), traduzir),
                 encontro.nivel(),
-                encontro.notas());
+                traduzirTodos(encontro.notas(), traduzir));
+    }
+
+    private static Set<String> traduzirTodos(Set<String> textos, UnaryOperator<String> traduzir) {
+        return textos.stream()
+                .map(traduzir)
+                .collect(Collectors.toCollection(LinkedHashSet::new));
     }
 }

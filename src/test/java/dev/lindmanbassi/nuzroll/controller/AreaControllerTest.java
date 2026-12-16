@@ -73,7 +73,8 @@ class AreaControllerTest {
                     .andExpect(jsonPath("$[3].id").value("south-province-area-one"))
                     .andExpect(jsonPath("$[3].climas", contains("morning", "day", "evening", "night")))
                     .andExpect(jsonPath("$[3].condicaoImporta").value(true))
-                    .andExpect(jsonPath("$[3].lugares", hasItems("Pradaria", "Perto da cidade")));
+                    .andExpect(jsonPath("$[3].lugares[*].id", hasItems("Pradaria", "Perto da cidade")))
+                    .andExpect(jsonPath("$[3].lugares[*].nome", hasItems("Pradaria", "Perto da cidade")));
         }
 
         @Test
@@ -84,6 +85,42 @@ class AreaControllerTest {
             mockMvc.perform(get(AREAS, "bdsp"))
                     .andExpect(status().isNotFound())
                     .andExpect(jsonPath("$.detail").value("Jogo não encontrado"));
+        }
+
+        @Test
+        @DisplayName("Deve traduzir nomes e grupos das áreas quando o idioma for inglês")
+        void deveTraduzirAreasEmIngles() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(get(AREAS, "swsh").param("idioma", "en"))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$[0].id").value("route-1"))
+                    .andExpect(jsonPath("$[0].nome").value("Route 1"))
+                    .andExpect(jsonPath("$[0].grupo").value("Routes"))
+                    .andExpect(jsonPath("$[45].nome").value("Route 2 · Lakeside (across the lake)"));
+        }
+
+        @Test
+        @DisplayName("Deve traduzir o nome dos lugares e manter o id em português quando o idioma for inglês")
+        void deveTraduzirLugaresEmIngles() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(get(AREAS, "sv").param("idioma", "en"))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$[3].nome").value("South Province (Area One)"))
+                    .andExpect(jsonPath("$[3].grupo").value("South Province"))
+                    .andExpect(jsonPath("$[3].lugares[?(@.id == 'Pradaria')].nome", contains("Grassland")))
+                    .andExpect(jsonPath("$[3].lugares[?(@.id == 'Perto da cidade')].nome", contains("Near town")));
+        }
+
+        @Test
+        @DisplayName("Deve retornar 400 quando o idioma for inválido")
+        void deveRetornar400QuandoIdiomaInvalido() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(get(AREAS, "swsh").param("idioma", "fr"))
+                    .andExpect(status().isBadRequest())
+                    .andExpect(jsonPath("$.detail").value("Valor inválido para o parâmetro 'idioma'"));
         }
     }
 
@@ -177,6 +214,29 @@ class AreaControllerTest {
                     .andExpect(jsonPath("$.encontros.length()").value(3))
                     .andExpect(jsonPath("$.encontros[0].nivel").value("5"))
                     .andExpect(jsonPath("$.encontros[0].notas", hasSize(1)));
+        }
+
+        @Test
+        @DisplayName("Deve traduzir os lugares dos encontros quando o idioma for inglês")
+        void deveTraduzirLugaresDosEncontrosEmIngles() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(get(ENCONTROS, "sv", "south-province-area-one")
+                            .param("lugar", "Pradaria")
+                            .param("idioma", "en"))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.encontros[0].especie").value("Lechonk"))
+                    .andExpect(jsonPath("$.encontros[0].lugares", contains("Grassland")));
+        }
+
+        @Test
+        @DisplayName("Deve traduzir as notas dos encontros quando o idioma for inglês")
+        void deveTraduzirNotasDosEncontrosEmIngles() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(get(ENCONTROS, "sv", "cabo-poco").param("idioma", "en"))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.encontros[0].notas", contains("Starter: Director Clavell lets you pick one of the three")));
         }
 
         @Test

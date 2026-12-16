@@ -8,23 +8,31 @@ import dev.lindmanbassi.nuzroll.domain.enums.Metodo;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.UnaryOperator;
 
 public record AreaResponse(String id, String nome, String grupo, String dlc, List<Clima> climas, boolean condicaoImporta,
-                           List<String> lugares, Map<String, List<Metodo>> metodos) {
+                           List<LugarResponse> lugares, Map<String, List<Metodo>> metodos) {
 
-    public static AreaResponse from(Area area, DadosJogo dados) {
+    public static AreaResponse from(Area area, DadosJogo dados, UnaryOperator<String> traduzir) {
 
         var metodos = new LinkedHashMap<String, List<Metodo>>();
         dados.versoes().forEach(versao -> metodos.put(versao.getCodigo(), area.metodosDisponiveis(versao)));
 
         return new AreaResponse(
                 area.id(),
-                area.nome(),
-                area.grupo(),
+                traduzir.apply(area.nome()),
+                traduzir.apply(area.grupo()),
                 area.dlc(),
                 area.climas(),
                 area.isCondicaoImporta(),
-                dados.jogo().isFiltroDeLugar() ? area.lugares() : List.of(),
+                dados.jogo().isFiltroDeLugar() ? lugares(area, traduzir) : List.of(),
                 metodos);
+    }
+
+    private static List<LugarResponse> lugares(Area area, UnaryOperator<String> traduzir) {
+        return area.lugares()
+                .stream()
+                .map(lugar -> new LugarResponse(lugar, traduzir.apply(lugar)))
+                .toList();
     }
 }

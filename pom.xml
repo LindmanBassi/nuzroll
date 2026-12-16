@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>dev.lindmanbassi</groupId>
 	<artifactId>nuzroll</artifactId>
-	<version>1.1.0</version>
+	<version>1.2.0</version>
 	<name>nuzroll</name>
 	<description>Roleta de encontros Nuzlocke para Pokémon Sword/Shield e Scarlet/Violet</description>
 	<properties>

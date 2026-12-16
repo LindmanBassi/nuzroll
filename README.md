@@ -23,6 +23,7 @@ O backend é em **Java 21 e Spring Boot**: os dados de encontros de cada jogo s�
 - 🗺️ Ordem dos desafios e level caps nos dois jogos, com as lutas de rival e da história no caminho e o mapa de Paldea marcando onde fica cada desafio
 - 🧩 DLCs dos dois jogos, que o jogador inclui ou não no Nuzlocke marcando uma caixa ao lado da área: The Isle of Armor e The Crown Tundra (35 áreas) no Sword/Shield, The Teal Mask e The Indigo Disk (23 áreas) no Scarlet/Violet
 - ⚖️ Modo ponderado (taxa real do jogo) ou simples (chances iguais)
+- 🌐 Site em português ou inglês, com um botão no topo; na primeira visita, segue o idioma do navegador
 - 📱 Feito para o celular, com tema claro e escuro
 
 ![Roleta do Nuzroll](imagens/roleta.png)
@@ -49,6 +50,7 @@ O backend é em **Java 21 e Spring Boot**: os dados de encontros de cada jogo s�
 - [x] CI com GitHub Actions
 - [x] Imagem Docker
 - [x] Deploy em produção
+- [x] Site e API em português e inglês
 - [ ] Dupes clause automática e runs salvas (PostgreSQL, Spring Data JPA e Flyway)
 - [x] DLCs do Scarlet/Violet: The Teal Mask e The Indigo Disk
 - [x] DLCs do Sword/Shield: The Isle of Armor e The Crown Tundra
@@ -108,6 +110,8 @@ Filtros (na query string do GET e no corpo do POST), todos opcionais:
 | `lugar` | `any` ou um dos `lugares` da área (só sv) | `any` |
 | `metodos` | `ow`, `grass`, `water`, `fish`, `tree`, `gift`, `trade`, `fossil`, `static`, `fixed` | `ow,grass` (swsh) ou `ow` (sv) |
 | `modo` | `weighted`, `simple` | `weighted` |
+
+Os três endpoints de áreas aceitam também `idioma` na query string (`pt`, o padrão, ou `en`, inclusive no POST). Em inglês, a API traduz nomes de área e grupos, lugares, notas e os nomes de forma como "Rotom (Forno)". Nomes de Pokémon e de lugares do jogo já vêm em inglês. Cada lugar da área vem como `{ "id", "nome" }`: o `id` é o valor do filtro `lugar` e não muda com o idioma.
 
 Água e pesca começam de fora porque dependem de itens que o jogador só ganha mais tarde. Os tipos sem taxa também começam de fora, mas entram sozinhos numa área que só tem esse tipo de encontro. A resposta informa em `metodos` os tipos usados de fato.
 
@@ -179,17 +183,18 @@ API REST no padrão MVC, com pacotes por camada:
 dev.lindmanbassi.nuzroll
 ├── config/        → gerador aleatório, cache dos arquivos estáticos e documentação OpenAPI
 ├── controller/    → endpoints REST
-├── service/       → jogos (JogoService), regra do sorteio (EncontroService) e sorteio (SorteioService)
-├── repository/    → leitura do JSON no startup e dados em memória
+├── service/       → jogos (JogoService), regra do sorteio (EncontroService), sorteio (SorteioService) e tradução (TraducaoService)
+├── repository/    → leitura dos JSON no startup e dados em memória
 ├── domain/        → áreas, tabelas, encontros e espécies
-│   └── enums/     → Jogo, Versao, Clima, TipoCondicao, Metodo, Modo
+│   └── enums/     → Jogo, Versao, Clima, TipoCondicao, Metodo, Modo, Idioma
 ├── dto/           → records de request/response
 ├── exception/     → exceções de negócio
 └── handler/       → tratamento global de erros
 ```
 
 - **Sem banco de dados:** os dados são estáticos. Os arquivos de `src/main/resources/data` são lidos uma vez, convertidos para records imutáveis e validados: um por jogo base (`swsh_encontros.json`, `sv_encontros.json`) e um por DLC (`swsh_isle_of_armor.json`, `swsh_crown_tundra.json`, `sv_teal_mask.json`, `sv_indigo_disk.json`), que traz só as áreas e as espécies novas. Uma espécie inexistente, um sprite fora da folha, um clima desconhecido ou uma área de DLC sem "(DLC - …)" no nome impedem a aplicação de subir.
-- **Frontend** em `src/main/resources/static`, sem framework e sem build. Os ícones vêm de uma folha de sprites por jogo, recortada no tamanho que a API informa.
+- **Tradução:** `traducoes_en.json` guarda o inglês dos textos em português dos dados, separado por grupos, áreas, lugares, espécies e notas. Um texto como "Patchy Field · Pradaria" é traduzido parte por parte. A lista `semTraducao` registra os trechos que já estão em inglês, e um teste falha se algum texto dos dados ficar sem tradução.
+- **Frontend** em `src/main/resources/static`, sem framework e sem build. Os ícones vêm de uma folha de sprites por jogo, recortada no tamanho que a API informa. Os textos da página ficam em `js/i18n.js`.
 
 ---
 
@@ -198,7 +203,8 @@ dev.lindmanbassi.nuzroll
 - **Dados:** as 81 áreas do Sword/Shield (46 do jogo base e 35 das DLCs) e as 59 do Scarlet/Violet (36 do jogo base e 23 das DLCs) em ordem, as áreas de DLC depois das do jogo base, toda espécie citada existe, todo sprite cabe na folha e arquivos inconsistentes são rejeitados
 - **Regra do sorteio:** o exemplo da Rota 1, a pradaria da South Province (Area One), a Pokémon League, Apple Hills e o ovo do Jacq nas DLCs do Scarlet/Violet, Warm-Up Tunnel, Path to the Peak e Crown Shrine nas DLCs do Sword/Shield, probabilidades somando 1 em todas as combinações de jogo, área, versão, clima, lugar, tipos de encontro e modo, exclusivos de versão nos dois jogos, restrição por clima e por horário, tipos de encontro efetivos, filtro de lugar, faixa de nível e modo simples
 - **Sorteio:** resultado determinístico com gerador fixo e, em 100 mil sorteios, frequência de cada Pokémon próxima da sua chance
-- **API:** os quatro endpoints com MockMvc, incluindo os casos de `400`, `404` e `422`
+- **API:** os quatro endpoints com MockMvc, incluindo os casos de `400`, `404` e `422` e as respostas em inglês
+- **Tradução:** todo grupo, lugar e nota dos dois jogos tem tradução, e textos compostos são traduzidos parte por parte
 - **Configuração:** cache dos estáticos, health check e documentação OpenAPI (os filtros de encontros aparecem como parâmetros separados)
 - Padrão: `@Nested` por método, `@DisplayName` em português e estrutura Arrange / Act / Assert
 

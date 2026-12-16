@@ -86,6 +86,23 @@ class SorteioControllerTest {
         }
 
         @Test
+        @DisplayName("Deve devolver a lista traduzida quando o idioma for inglês")
+        void deveTraduzirListaEmIngles() throws Exception {
+
+            //Act & Assert
+            mockMvc.perform(post(SORTEIOS, "sv", "south-province-area-one")
+                            .param("idioma", "en")
+                            .contentType(MediaType.APPLICATION_JSON)
+                            .content("""
+                                    {"versao": "scarlet", "lugar": "Pradaria", "metodos": ["ow"]}
+                                    """))
+                    .andExpect(status().isOk())
+                    .andExpect(jsonPath("$.indice").value(2))
+                    .andExpect(jsonPath("$.encontros[2].especie").value("Hoppip"))
+                    .andExpect(jsonPath("$.encontros[2].lugares", contains("Grassland")));
+        }
+
+        @Test
         @DisplayName("Deve usar os filtros padrão e devolver a mesma lista do GET de encontros")
         void deveDevolverMesmaListaDoGet() throws Exception {
 
