@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roleta Nuzlocke</title>
+<meta name="description" content="Roleta que sorteia qual Pokémon capturar em cada área de Pokémon Sword/Shield e Scarlet/Violet, para quem joga Nuzlocke.">
+<meta name="theme-color" content="#1c86d8">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Roleta Nuzlocke">
+<meta property="og:title" content="Roleta Nuzlocke">
+<meta property="og:description" content="Sorteie qual Pokémon capturar em cada área de Sword/Shield e Scarlet/Violet, com as chances reais do jogo.">
+<meta property="og:image" content="img/previa.png?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Roleta Nuzlocke: uma roleta com os Pokémon da Rota 1 de Sword e Shield">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23fff' stroke='%2311142a' stroke-width='3'/%3E%3Cpath d='M2 16a14 14 0 0 1 28 0z' fill='%231c86d8' stroke='%2311142a' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23fff' stroke='%2311142a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css?v=7">
+<script type="module" src="js/app.js?v=9"></script>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Roleta Nuzlocke</h1>
+      <p id="sub">Carregando…</p>
+    </div>
+    <div class="picks">
+      <div class="seg jogo" id="jogo" role="group" aria-label="Jogo">
+        <button data-g="swsh" aria-pressed="false">Sword / Shield</button>
+        <button data-g="sv" aria-pressed="false">Scarlet / Violet</button>
+      </div>
+      <div class="seg" id="ver" role="group" aria-label="Versão"></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap stage">
+  <section class="ctl" aria-label="Filtros">
+    <div>
+      <div class="area-top">
+        <label for="area">Área</label>
+        <label class="dlc" id="dlc-box" hidden><input type="checkbox" id="dlc"> Incluir áreas das DLCs</label>
+      </div>
+      <select id="area"></select>
+      <p class="hint" id="area-hint"></p>
+    </div>
+    <div id="pl-box" hidden>
+      <span class="lab">Onde você está</span>
+      <div class="chips" id="pl" role="group" aria-label="Onde você está"></div>
+    </div>
+    <div id="wx-box">
+      <span class="lab" id="wx-lab">Clima atual na área</span>
+      <div class="chips" id="wx" role="group" aria-label="Clima"></div>
+    </div>
+    <div>
+      <span class="lab">Tipos de encontro que contam</span>
+      <div class="chips" id="meth" role="group" aria-label="Tipos de encontro"></div>
+      <p class="hint" id="meth-hint" aria-live="polite"></p>
+    </div>
+    <div>
+      <span class="lab">Modo da roleta</span>
+      <div class="chips" id="mode" role="group" aria-label="Modo">
+        <button data-m="simple" aria-pressed="false">Simples · chances iguais</button>
+        <button data-m="weighted" aria-pressed="true">Ponderado · taxa do jogo</button>
+      </div>
+      <p class="hint" id="mode-hint"></p>
+    </div>
+  </section>
+
+  <section class="wheelbox" aria-label="Roleta">
+    <div class="wheel">
+      <canvas id="cv" aria-hidden="true"></canvas>
+      <div class="pin"></div>
+      <div class="hub" id="hub">—</div>
+    </div>
+    <button class="go" id="go" disabled>Carregando…</button>
+    <div class="res empty" id="res" aria-live="polite">Escolha a área e gire para sortear o encontro.</div>
+    <noscript><p class="hint">Ative o JavaScript para usar a roleta.</p></noscript>
+  </section>
+</main>
+
+<section class="wrap list" aria-labelledby="list-h">
+  <h2 id="list-h">Encontros possíveis</h2>
+  <p class="sub" id="list-sub"></p>
+  <div class="rows" id="rows"></div>
+</section>
+
+<section class="wrap caps" aria-labelledby="caps-h">
+  <h2 id="caps-h">Ordem e level caps</h2>
+  <p class="sub">Level cap: nenhum Pokémon do time passa do nível do Pokémon mais forte do próximo desafio. O número à direita é esse nível. As lutas sem número são contra rivais e chefes da história, no caminho entre um desafio e outro.</p>
+  <img class="mapa" data-jogo="sv" hidden src="img/mapa-sv.webp?v=1" width="900" height="900" loading="lazy" alt="Mapa de Paldea com os 18 desafios numerados na ordem recomendada: ginásios em vermelho, Titãs em verde e Equipe Star em azul">
+  <ol data-jogo="swsh">
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Postwick · Hop</span><span class="nv">Nv. 5</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Rota 2 · Hop</span><span class="nv">Nv. 8</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Motostoke · Hop</span><span class="nv">Nv. 14</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Galar Mine · Bede</span><span class="nv">Nv. 16</span></li>
+      <li><span class="num">1</span><span class="cat g">Ginásio</span><span class="nome">Turffield · Milo <span class="t t-Grass">Planta</span></span><span class="nv">Nv. 20</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Rota 5 · Hop</span><span class="nv">Nv. 21</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Galar Mine No. 2 · Bede</span><span class="nv">Nv. 23</span></li>
+      <li><span class="num">2</span><span class="cat g">Ginásio</span><span class="nome">Hulbury · Nessa <span class="t t-Water">Água</span></span><span class="nv">Nv. 24</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Motostoke (Budew Drop Inn) · Marnie</span><span class="nv">Nv. 26</span></li>
+      <li><span class="num">3</span><span class="cat g">Ginásio</span><span class="nome">Motostoke · Kabu <span class="t t-Fire">Fogo</span></span><span class="nv">Nv. 27</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Stow-on-Side · Hop</span><span class="nv">Nv. 33</span></li>
+      <li data-versao="sword"><span class="num">4</span><span class="cat g">Ginásio</span><span class="nome">Stow-on-Side · Bea <span class="t t-Fighting">Lutador</span></span><span class="nv">Nv. 36</span></li>
+      <li data-versao="shield"><span class="num">4</span><span class="cat g">Ginásio</span><span class="nome">Stow-on-Side · Allister <span class="t t-Ghost">Fantasma</span></span><span class="nv">Nv. 36</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Stow-on-Side (depois do ginásio) · Bede</span><span class="nv">Nv. 35</span></li>
+      <li><span class="num">5</span><span class="cat g">Ginásio</span><span class="nome">Ballonlea · Opal <span class="t t-Fairy">Fada</span></span><span class="nv">Nv. 38</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Rota 7 · Hop</span><span class="nv">Nv. 37</span></li>
+      <li data-versao="sword"><span class="num">6</span><span class="cat g">Ginásio</span><span class="nome">Circhester · Gordie <span class="t t-Rock">Pedra</span></span><span class="nv">Nv. 42</span></li>
+      <li data-versao="shield"><span class="num">6</span><span class="cat g">Ginásio</span><span class="nome">Circhester · Melony <span class="t t-Ice">Gelo</span></span><span class="nv">Nv. 42</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Circhester (depois do ginásio) · Hop</span><span class="nv">Nv. 41</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Rota 9 · Marnie</span><span class="nv">Nv. 44</span></li>
+      <li><span class="num">7</span><span class="cat g">Ginásio</span><span class="nome">Spikemuth · Piers <span class="t t-Dark">Sombrio</span></span><span class="nv">Nv. 46</span></li>
+      <li><span class="num">8</span><span class="cat g">Ginásio</span><span class="nome">Hammerlocke · Raihan <span class="t t-Dragon">Dragão</span></span><span class="nv">Nv. 48</span></li>
+      <li><span class="num"></span><span class="cat l">Copa</span><span class="nome">Semifinal · Marnie</span><span class="nv">Nv. 49</span></li>
+      <li><span class="num"></span><span class="cat l">Copa</span><span class="nome">Semifinal · Hop</span><span class="nv">Nv. 49</span></li>
+      <li><span class="num"></span><span class="cat h">Macro Cosmos</span><span class="nome">Rose Tower · Oleana</span><span class="nv">Nv. 52</span></li>
+      <li><span class="num"></span><span class="cat l">Copa</span><span class="nome">Final · Bede <span class="t t-Fairy">Fada</span></span><span class="nv">Nv. 53</span></li>
+      <li><span class="num"></span><span class="cat l">Copa</span><span class="nome">Final · Nessa <span class="t t-Water">Água</span></span><span class="nv">Nv. 53</span></li>
+      <li data-versao="sword"><span class="num"></span><span class="cat l">Copa</span><span class="nome">Final · Bea <span class="t t-Fighting">Lutador</span></span><span class="nv">Nv. 54</span></li>
+      <li data-versao="shield"><span class="num"></span><span class="cat l">Copa</span><span class="nome">Final · Allister <span class="t t-Ghost">Fantasma</span></span><span class="nv">Nv. 54</span></li>
+      <li><span class="num"></span><span class="cat l">Copa</span><span class="nome">Final · Raihan <span class="t t-Dragon">Dragão</span></span><span class="nv">Nv. 55</span></li>
+      <li><span class="num"></span><span class="cat h">Macro Cosmos</span><span class="nome">Energy Plant · Rose</span><span class="nv">Nv. 57</span></li>
+      <li><span class="num"></span><span class="cat h">Lendário</span><span class="nome">Energy Plant · Eternatus</span><span class="nv">Nv. 60</span></li>
+      <li><span class="num">9</span><span class="cat l">Campeão</span><span class="nome">Wyndon · Leon</span><span class="nv">Nv. 65</span></li>
+  </ol>
+  <ol data-jogo="sv" hidden>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Cabo Poco · Nemona</span><span class="nv">Nv. 5</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Poco Path · Arven</span><span class="nv">Nv. 5</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">South Province (Area One) · Nemona</span><span class="nv">Nv. 9</span></li>
+      <li><span class="num">1</span><span class="cat g">Ginásio</span><span class="nome">Cortondo · Katy <span class="t t-Bug">Inseto</span></span><span class="nv">Nv. 15</span></li>
+      <li><span class="num">2</span><span class="cat ti">Titã</span><span class="nome">Stony Cliff · Klawf</span><span class="nv">Nv. 16</span></li>
+      <li><span class="num">3</span><span class="cat g">Ginásio</span><span class="nome">Artazon · Brassius <span class="t t-Grass">Planta</span></span><span class="nv">Nv. 17</span></li>
+      <li><span class="num">4</span><span class="cat ti">Titã</span><span class="nome">Open Sky · Bombirdier</span><span class="nv">Nv. 20</span></li>
+      <li><span class="num">5</span><span class="cat e">Equipe Star</span><span class="nome">Dark Crew · Giacomo <span class="t t-Dark">Sombrio</span></span><span class="nv">Nv. 21</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">No 3º ginásio · Nemona</span><span class="nv">Nv. 22</span></li>
+      <li><span class="num">6</span><span class="cat g">Ginásio</span><span class="nome">Levincia · Iono <span class="t t-Electric">Elétrico</span></span><span class="nv">Nv. 24</span></li>
+      <li><span class="num">7</span><span class="cat e">Equipe Star</span><span class="nome">Fire Crew · Mela <span class="t t-Fire">Fogo</span></span><span class="nv">Nv. 27</span></li>
+      <li><span class="num">8</span><span class="cat ti">Titã</span><span class="nome">Lurking Steel · Orthworm</span><span class="nv">Nv. 29</span></li>
+      <li><span class="num">9</span><span class="cat g">Ginásio</span><span class="nome">Cascarrafa · Kofu <span class="t t-Water">Água</span></span><span class="nv">Nv. 30</span></li>
+      <li><span class="num">10</span><span class="cat e">Equipe Star</span><span class="nome">Poison Crew · Atticus <span class="t t-Poison">Venenoso</span></span><span class="nv">Nv. 33</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">No 5º ginásio · Nemona</span><span class="nv">Nv. 37</span></li>
+      <li><span class="num">11</span><span class="cat g">Ginásio</span><span class="nome">Medali · Larry <span class="t t-Normal">Normal</span></span><span class="nv">Nv. 36</span></li>
+      <li><span class="num">12</span><span class="cat g">Ginásio</span><span class="nome">Montenevera · Ryme <span class="t t-Ghost">Fantasma</span></span><span class="nv">Nv. 42</span></li>
+      <li><span class="num">13</span><span class="cat ti">Titã</span><span class="nome">Quaking Earth · Great Tusk / Iron Treads</span><span class="nv">Nv. 45</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">No 7º ginásio · Nemona</span><span class="nv">Nv. 43</span></li>
+      <li><span class="num">14</span><span class="cat g">Ginásio</span><span class="nome">Alfornada · Tulip <span class="t t-Psychic">Psíquico</span></span><span class="nv">Nv. 45</span></li>
+      <li><span class="num">15</span><span class="cat g">Ginásio</span><span class="nome">Glaseado · Grusha <span class="t t-Ice">Gelo</span></span><span class="nv">Nv. 48</span></li>
+      <li><span class="num">16</span><span class="cat e">Equipe Star</span><span class="nome">Fairy Crew · Ortega <span class="t t-Fairy">Fada</span></span><span class="nv">Nv. 51</span></li>
+      <li><span class="num">17</span><span class="cat ti">Titã</span><span class="nome">False Dragon · Dondozo e Tatsugiri</span><span class="nv">Nv. 57</span></li>
+      <li><span class="num">18</span><span class="cat e">Equipe Star</span><span class="nome">Fighting Crew · Eri <span class="t t-Fighting">Lutador</span></span><span class="nv">Nv. 56</span></li>
+      <li><span class="num">19</span><span class="cat l">Liga</span><span class="nome">Elite dos Quatro · Rika <span class="t t-Ground">Terrestre</span></span><span class="nv">Nv. 58</span></li>
+      <li><span class="num">20</span><span class="cat l">Liga</span><span class="nome">Elite dos Quatro · Poppy <span class="t t-Steel">Aço</span></span><span class="nv">Nv. 59</span></li>
+      <li><span class="num">21</span><span class="cat l">Liga</span><span class="nome">Elite dos Quatro · Larry <span class="t t-Flying">Voador</span></span><span class="nv">Nv. 60</span></li>
+      <li><span class="num">22</span><span class="cat l">Liga</span><span class="nome">Elite dos Quatro · Hassel <span class="t t-Dragon">Dragão</span></span><span class="nv">Nv. 61</span></li>
+      <li><span class="num">23</span><span class="cat l">Liga</span><span class="nome">Campeã · Geeta</span><span class="nv">Nv. 62</span></li>
+      <li><span class="num"></span><span class="cat h">História</span><span class="nome">Mesagoza (Academia) · Diretor Clavell</span><span class="nv">Nv. 61</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Poco Path (farol) · Arven</span><span class="nv">Nv. 63</span></li>
+      <li><span class="num"></span><span class="cat h">História</span><span class="nome">Mesagoza (Academia) · Penny</span><span class="nv">Nv. 63</span></li>
+      <li><span class="num"></span><span class="cat r">Rival</span><span class="nome">Mesagoza · Nemona (Campeã)</span><span class="nv">Nv. 66</span></li>
+      <li data-versao="scarlet"><span class="num"></span><span class="cat h">História</span><span class="nome">Zero Lab · Professora Sada (IA)</span><span class="nv">Nv. 67</span></li>
+      <li data-versao="violet"><span class="num"></span><span class="cat h">História</span><span class="nome">Zero Lab · Professor Turo (IA)</span><span class="nv">Nv. 67</span></li>
+  </ol>
+  <p class="sub" data-jogo="sv" hidden>Em Scarlet e Violet a ordem é livre: esta é a ordem recomendada pelos níveis. Ginásios, Titãs e Equipe Star podem ser feitos intercalados, e a Liga vem depois dos 8 ginásios. A Nemona aparece conforme o número de ginásios vencidos: depois de 2, ao chegar no 3º; depois de 4, ao chegar no 5º; e ao chegar no 7º. Para o final (The Way Home) é preciso fechar as três histórias: Liga, Equipe Star (Clavell e Penny) e Path of Legends (Arven). Depois da IA vem o Koraidon (Scarlet) ou Miraidon (Violet) dela, Nv. 72, enfrentado só com o seu lendário.</p>
+</section>
+
+<footer class="wrap notes">
+  <h2>Como funciona e de onde vêm os dados</h2>
+  <ul data-jogo="swsh">
+    <li>No modo ponderado, o sorteio imita o jogo: se o clima estiver em "Qualquer", cada clima da área tem o mesmo peso; dentro dele, cada tipo de encontro marcado (visíveis, grama, água, pesca) também tem o mesmo peso; e aí cada Pokémon pesa pela taxa da tabela. Árvore, presentes, trocas, fósseis, estáticos e fixos pesam pelo número de Pokémon: um fixo sozinho conta como um Pokémon a mais na área, e não como metade da roleta. Na Wild Area, onde há várias manchas de grama, cada mancha conta como uma tabela.</li>
+    <li>No modo simples, todo Pokémon que aparece com os filtros escolhidos tem a mesma chance, por mais raro que seja no jogo.</li>
+    <li>Presentes, trocas, fósseis, estáticos e fixos não têm taxa no jogo: dentro de cada um desses tipos, todos os Pokémon pesam igual. Os fortes da Wild Area entram como fixos; o nível deles é alto e eles mudam conforme o clima. Ficaram de fora os iniciais (cada um escolhe o seu), os encontros por curry, os Max Raids, o Pikachu e o Eevee que dependem de save do Let's Go, o Slowpoke de Galar da estação de Wedgehurst e tudo que só vem depois de virar Campeão: Charmander, Type: Null e Zacian/Zamazenta. Nas DLCs entram os presentes do Master Dojo (Kubfu, Bulbasaur ou Squirtle e Porygon), o Cosmog de Freezington, o Calyrex com o cavalo que você escolher e os Regis das ruínas. Ficaram de fora os pássaros lendários de Galar, os lendários das Dynamax Adventures e os prêmios da caça aos Diglett.</li>
+    <li>A Slumbering Weald conta pela 2ª visita, no Darkest Day, antes da final contra o Leon: na primeira visita ainda não dá pra capturar. A entrada do bosque tem Pokémon de nível 2-3 e a parte funda, de nível 45-47.</li>
+    <li>Na Wild Area, alguns Pokémon aparecem num nível acima do que você consegue capturar com as insígnias que tem. Se cair um desses, ou um repetido (dupes clause), é só girar de novo. Nuzlocke é na honra.</li>
+    <li>Taxas da Wild Area: <a href="https://gamerguides.com/pokemon-sword-and-shield/guide/the-wild-area/rolling-fields/random-encounter-data">GamerGuides</a>, conferidas tabela por tabela com o <a href="https://pokemondb.net/location/galar-rolling-fields">PokémonDB</a> e, onde as duas discordavam, com o Serebii. Rotas, cavernas, cidades, presentes, trocas e Pokémon fortes: <a href="https://serebii.net/pokearth/galar/route1.shtml">Serebii</a>. As poucas tabelas que nem as fontes fecham em 100% foram normalizadas. DLCs Isle of Armor e Crown Tundra: taxas do PokémonDB conferidas com o Serebii, que também deu os climas de cada área, os encontros especiais, os presentes e os lendários. Ícones: <a href="https://github.com/msikma/pokesprite">PokéSprite</a>.</li>
+  </ul>
+  <ul data-jogo="sv" hidden>
+    <li>No modo ponderado: se o horário estiver em "Qualquer", cada horário do dia tem o mesmo peso; dentro dele, visíveis e água dividem igualmente a fatia deles, e presentes, trocas, estáticos e fixos pesam pelo número de Pokémon (um fixo sozinho conta como um Pokémon a mais na área); cada bioma da área (pradaria, floresta, lago, caverna…) conta como uma tabela; e, dentro do bioma, cada Pokémon pesa pelo peso de spawn do jogo. O jogo não diz quanto de cada bioma existe na área, então, em "Qualquer lugar", um bioma pequeno vale o mesmo que um grande. Para ficar mais fiel, marque em "Onde você está" o bioma em que você está andando: aí só valem os spawns dele.</li>
+    <li>No modo simples, todo Pokémon que aparece com os filtros escolhidos tem a mesma chance, por mais raro que seja no jogo.</li>
+    <li>Formas que só mudam a aparência (cores do Flabébé, plumagens do Squawkabilly, listras do Basculin, gênero, estações do Deerling, formas do Tatsugiri) contam como um Pokémon só. Formas com tipo ou estilo diferente contam separado: os Tauros de Paldea, o Wooper de Paldea, o Oricorio e as formas do Lycanroc.</li>
+    <li>Presentes, trocas, estáticos e fixos não têm taxa no jogo: dentro de cada tipo, todos pesam igual. Em "Fixos" estão os Pokémon parados em pontos do mapa, os Pokémon Tera que já entram terastalizados, os Gimmighoul dos baús e os ex-Titãs. Ficaram de fora os surtos (mass outbreaks), as Tera Raids, os lendários do Snacksworth e o que só vem depois da história das DLCs: o Loyal Three, o Ursaluna Bloodmoon, o Pecharunt e os Paradoxos novos.</li>
+    <li>O nível mostrado é a faixa em que o Pokémon aparece naquela área. Se cair um repetido (dupes clause), é só girar de novo. Nuzlocke é na honra.</li>
+    <li>Spawns, pesos, horários, níveis e Pokémon fixos: <a href="https://bulbapedia.bulbagarden.net/wiki/South_Province_(Area_One)">Bulbapedia</a>, área por área, com os dados extraídos do jogo; os exclusivos de cada versão foram conferidos com a lista oficial. Trocas, presentes e Titãs: <a href="https://serebii.net/scarletviolet/ingametrades.shtml">Serebii</a>. DLCs The Teal Mask e The Indigo Disk e Pokémon League: <a href="https://github.com/TurboTime29/Scarlet-Pokedex">TurboTime29/Scarlet-Pokedex</a>. Ícones: <a href="https://github.com/PokeAPI/sprites">PokéAPI</a>.</li>
+  </ul>
+  <p class="legal">Pokémon e nomes relacionados são marcas da Nintendo, Game Freak e The Pokémon Company. Este é um site de fã, sem fins lucrativos.</p>
+</footer>
+
+</body>
+</html>

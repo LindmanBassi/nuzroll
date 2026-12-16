@@ -1,0 +1,10413 @@
+{
+ "game": "swsh",
+ "dlc": "The Crown Tundra",
+ "areas": [
+  {
+   "id": "slippery-slope",
+   "name": "Slippery Slope (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Smoochum",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Snom",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Swinub",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Wooloo",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Smoochum",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Snom",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Swablu",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Swinub",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Magby",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Wooloo",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Smoochum",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Snom",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Swinub",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Smoochum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Swinub",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Gothita",
+       "sword": 18,
+       "shield": 0
+      },
+      {
+       "species": "Hatenna",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Solosis",
+       "sword": 0,
+       "shield": 18
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Smoochum",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Snom",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Swinub",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "tree",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 70,
+       "shield": 70
+      },
+      {
+       "species": "Greedent",
+       "sword": 30,
+       "shield": 30
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dubwool",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Piloswine",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Piloswine",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Snom",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Phantump",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Sneasel",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Piloswine",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Dubwool",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Piloswine",
+       "sword": 29,
+       "shield": 29
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Piloswine",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Snom",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Duosion",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Gothorita",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Hatenna",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Impidimp",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mamoswine",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snom",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mamoswine",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Swablu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Trevenant",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Weavile",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmortar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mamoswine",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jynx",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mamoswine",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Swablu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glalie",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jynx",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mamoswine",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gothitelle",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Grimmsnarl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hattrem",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jynx",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Reuniclus",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snom",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "freezington",
+   "name": "Freezington (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "gift",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Cosmog",
+       "sword": 1,
+       "shield": 1,
+       "level": "5",
+       "note": "Presente em Freezington, depois de capturar o Calyrex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frostpoint-field",
+   "name": "Frostpoint Field (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Smoochum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snover",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Wooloo",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Smoochum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snover",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Swablu",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Magby",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Smoochum",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Snover",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Wooloo",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Smoochum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snover",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillite",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Gothita",
+       "sword": 20,
+       "shield": 0
+      },
+      {
+       "species": "Hatenna",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Smoochum",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Snover",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Solosis",
+       "sword": 0,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "tree",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 70,
+       "shield": 70
+      },
+      {
+       "species": "Greedent",
+       "sword": 30,
+       "shield": 30
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 49,
+       "shield": 49
+      },
+      {
+       "species": "Dubwool",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 49,
+       "shield": 49
+      },
+      {
+       "species": "Swablu",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Sneasel",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 49,
+       "shield": 49
+      },
+      {
+       "species": "Dubwool",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 39,
+       "shield": 39
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Vanillish",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 49,
+       "shield": 49
+      },
+      {
+       "species": "Hattrem",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Duosion",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Gothorita",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Jynx",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Swablu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Weavile",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Abomasnow",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jynx",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eevee",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gothitelle",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hatterene",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jynx",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Reuniclus",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giants-bed",
+   "name": "Giant's Bed (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Shelmet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Wooloo",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Shelmet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Swablu",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dewpider",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Shelmet",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dewpider",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Elekid",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Shelmet",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Magby",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Wooloo",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Shelmet",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Shelmet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Vanillite",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Hatenna",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Shelmet",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "fish",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Basculin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magikarp",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Gyarados",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Whiscash",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Lileep",
+       "sword": 10,
+       "shield": 10
+      }
+     ]
+    },
+    {
+     "method": "tree",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 80,
+       "shield": 80
+      },
+      {
+       "species": "Greedent",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 17
+      },
+      {
+       "species": "Dubwool",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Gurdurr",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Eevee",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 17
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Linoone-Galar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Lampent",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Araquanid",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 17
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 17
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Araquanid",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Galvantula",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 19,
+       "shield": 24
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 19,
+       "shield": 24
+      },
+      {
+       "species": "Bronzong",
+       "sword": 11,
+       "shield": 16
+      },
+      {
+       "species": "Dubwool",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Durant",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Heatmor",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 21,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 17
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 19,
+       "shield": 24
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 19,
+       "shield": 24
+      },
+      {
+       "species": "Bronzong",
+       "sword": 11,
+       "shield": 16
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Absol",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 17,
+       "shield": 22
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 17,
+       "shield": 22
+      },
+      {
+       "species": "Bronzong",
+       "sword": 10,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Hattrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Lampent",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Morgrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Clefairy",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "normal",
+      "overcast",
+      "rain",
+      "thunder",
+      "sun",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 33,
+       "shield": 33
+      },
+      {
+       "species": "Basculin",
+       "sword": 33,
+       "shield": 33
+      },
+      {
+       "species": "Magikarp",
+       "sword": 33,
+       "shield": 33
+      },
+      {
+       "species": "Feebas",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Basculin",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Magikarp",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillish",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Feebas",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Conkeldurr",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eevee",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Leafeon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Altaria",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Chandelure",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Obstagoon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Swablu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Umbreon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Araquanid",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Obstagoon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vaporeon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Araquanid",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electivire",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Galvantula",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Jolteon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Durant",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Flareon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Heatmor",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmortar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Espeon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glalie",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glaceon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glalie",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gyarados",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aerodactyl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Chandelure",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Clefable",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Grimmsnarl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hatterene",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Milotic",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoking",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidoqueen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorina",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Nidorino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snorlax",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sylveon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whiscash",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "old-cemetery",
+   "name": "Old Cemetery (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Karrablast",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Phantump",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Sinistea",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Karrablast",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dewpider",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Sinistea",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Karrablast",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dewpider",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Elekid",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Karrablast",
+       "sword": 14,
+       "shield": 14
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 14,
+       "shield": 14
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 14,
+       "shield": 14
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 14,
+       "shield": 14
+      },
+      {
+       "species": "Sinistea",
+       "sword": 14,
+       "shield": 14
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Magby",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Sinistea",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Karrablast",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Sinistea",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Vanillite",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Karrablast",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Hatenna",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Sinistea",
+       "sword": 18,
+       "shield": 18
+      },
+      {
+       "species": "Karrablast",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 16,
+       "shield": 16
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 16,
+       "shield": 16
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 35,
+       "shield": 35
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 35,
+       "shield": 35
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Lampent",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Phantump",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Araquanid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Araquanid",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Galvantula",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Durant",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Heatmor",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sinistea",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Sinistea",
+       "sword": 21,
+       "shield": 21
+      },
+      {
+       "species": "Nidoran-F",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 12,
+       "shield": 12
+      },
+      {
+       "species": "Vanillish",
+       "sword": 12,
+       "shield": 12
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Absol",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Nidoran-F",
+       "sword": 22,
+       "shield": 17
+      },
+      {
+       "species": "Nidoran-M",
+       "sword": 22,
+       "shield": 17
+      },
+      {
+       "species": "Sinistea",
+       "sword": 21,
+       "shield": 21
+      },
+      {
+       "species": "Hattrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Lampent",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Ponyta-Galar",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Drakloak",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal",
+      "rain",
+      "thunder",
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dragapult",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Polteageist",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dragapult",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Trevenant",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dragapult",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Polteageist",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Polteageist",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Rapidash-Galar",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snowslide-slope",
+   "name": "Snowslide Slope (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Beldum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Wooloo",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Beldum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Phantump",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Beldum",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magby",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Snom",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Wooloo",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Beldum",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillite",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 34,
+       "shield": 34
+      },
+      {
+       "species": "Beldum",
+       "sword": 33,
+       "shield": 33
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 33,
+       "shield": 33
+      }
+     ]
+    },
+    {
+     "method": "fish",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Magikarp",
+       "sword": 45,
+       "shield": 45
+      },
+      {
+       "species": "Basculin",
+       "sword": 40,
+       "shield": 40
+      },
+      {
+       "species": "Gyarados",
+       "sword": 15,
+       "shield": 15
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 35,
+       "shield": 35
+      },
+      {
+       "species": "Beldum",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Dubwool",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Druddigon",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 35,
+       "shield": 35
+      },
+      {
+       "species": "Beldum",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Phantump",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Sneasel",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Beldum",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Dubwool",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Druddigon",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Beldum",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Beartic",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Delibird",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 20,
+       "shield": 25
+      },
+      {
+       "species": "Beldum",
+       "sword": 14,
+       "shield": 19
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Beartic",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Darumaka-Galar",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Absol",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Snom",
+       "sword": 35,
+       "shield": 35
+      },
+      {
+       "species": "Beldum",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Morgrem",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Amaura",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Clefairy",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aurorus",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Druddigon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snom",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aurorus",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Snom",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Trevenant",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Weavile",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Druddigon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dubwool",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmortar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aurorus",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Beartic",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glalie",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aurorus",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Beartic",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Darmanitan-Galar",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Glalie",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Amaura",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aurorus",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Clefable",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Grimmsnarl",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metagross",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Metang",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tunnel-to-the-top",
+   "name": "Tunnel to the Top (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "overcast"
+   ],
+   "tables": [
+    {
+     "method": "ow",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Zubat",
+       "sword": 40,
+       "shield": 40
+      },
+      {
+       "species": "Carbink",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Snorunt",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Bagon",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Gible",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Clefairy",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bagon",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Carbink",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Clefable",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Druddigon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Froslass",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Garchomp",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Gible",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Golbat",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Salamence",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Zubat",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "path-to-the-peak",
+   "name": "Path to the Peak (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "ow",
+     "weather": [
+      "normal",
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 70,
+       "shield": 70
+      },
+      {
+       "species": "Snom",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Druddigon",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 70,
+       "shield": 70
+      },
+      {
+       "species": "Snom",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Swablu",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 80,
+       "shield": 80
+      },
+      {
+       "species": "Snom",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 70,
+       "shield": 70
+      },
+      {
+       "species": "Snom",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Absol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Druddigon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Frosmoth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Altaria",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Frosmoth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Garchomp",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Salamence",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Frosmoth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Frosmoth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crown-shrine",
+   "name": "Crown Shrine (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "snow"
+   ],
+   "tables": [
+    {
+     "method": "static",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Calyrex",
+       "sword": 1,
+       "shield": 1,
+       "level": "80",
+       "note": "Lendário do fim da história do Calyrex"
+      },
+      {
+       "species": "Glastrier",
+       "sword": 1,
+       "shield": 1,
+       "level": "75",
+       "note": "Você escolhe qual cavalo atrair: Glastrier ou Spectrier"
+      },
+      {
+       "species": "Spectrier",
+       "sword": 1,
+       "shield": 1,
+       "level": "75",
+       "note": "Você escolhe qual cavalo atrair: Glastrier ou Spectrier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giants-foot",
+   "name": "Giant's Foot (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Cufant",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Sizzlipede",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Cufant",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Phantump",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Cufant",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Dewpider",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Cufant",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Dewpider",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Elekid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Cufant",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magby",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Sizzlipede",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Cufant",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillite",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Cufant",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Hatenna",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "fish",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Basculin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magikarp",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Gyarados",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Whiscash",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Lileep",
+       "sword": 10,
+       "shield": 10
+      }
+     ]
+    },
+    {
+     "method": "tree",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 80,
+       "shield": 80
+      },
+      {
+       "species": "Greedent",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 24,
+       "shield": 31
+      },
+      {
+       "species": "Bronzong",
+       "sword": 15,
+       "shield": 23
+      },
+      {
+       "species": "Centiskorch",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Gurdurr",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 24,
+       "shield": 31
+      },
+      {
+       "species": "Bronzong",
+       "sword": 15,
+       "shield": 23
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Phantump",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 24,
+       "shield": 31
+      },
+      {
+       "species": "Araquanid",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzong",
+       "sword": 15,
+       "shield": 23
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 19,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 10,
+       "shield": 18
+      },
+      {
+       "species": "Araquanid",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Galvantula",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 24,
+       "shield": 31
+      },
+      {
+       "species": "Bronzong",
+       "sword": 15,
+       "shield": 23
+      },
+      {
+       "species": "Centiskorch",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 22,
+       "shield": 29
+      },
+      {
+       "species": "Bronzong",
+       "sword": 12,
+       "shield": 20
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 19,
+       "shield": 26
+      },
+      {
+       "species": "Bronzong",
+       "sword": 10,
+       "shield": 18
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Snorunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Absol",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Copperajah",
+       "sword": 24,
+       "shield": 31
+      },
+      {
+       "species": "Bronzong",
+       "sword": 15,
+       "shield": 23
+      },
+      {
+       "species": "Stonjourner",
+       "sword": 15,
+       "shield": 0
+      },
+      {
+       "species": "Archen",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Claydol",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Hattrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Morgrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "normal",
+      "overcast",
+      "rain",
+      "thunder",
+      "sun",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Basculin",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Magikarp",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 24
+      },
+      {
+       "species": "Omanyte",
+       "sword": 24,
+       "shield": 0
+      },
+      {
+       "species": "Feebas",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Basculin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 20
+      },
+      {
+       "species": "Magikarp",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Omanyte",
+       "sword": 20,
+       "shield": 0
+      },
+      {
+       "species": "Vanillish",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Feebas",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Centiskorch",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Conkeldurr",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Altaria",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Bronzong",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Araquanid",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Centiskorch",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Archen",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Claydol",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Copperajah",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omanyte",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roaring-sea-caves",
+   "name": "Roaring-Sea Caves (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "overcast"
+   ],
+   "tables": [
+    {
+     "method": "water",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Basculin",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Magikarp",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Kabuto",
+       "sword": 0,
+       "shield": 24
+      },
+      {
+       "species": "Omanyte",
+       "sword": 24,
+       "shield": 0
+      },
+      {
+       "species": "Feebas",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Zubat",
+       "sword": 40,
+       "shield": 40
+      },
+      {
+       "species": "Carbink",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Piloswine",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Deino",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Larvitar",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Riolu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Golbat",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hydreigon",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Kabutops",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Lucario",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Omastar",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyranitar",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Zubat",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frigid-sea",
+   "name": "Frigid Sea (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal",
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 34,
+       "shield": 34
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 33,
+       "shield": 33
+      },
+      {
+       "species": "Spheal",
+       "sword": 33,
+       "shield": 33
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Dewpider",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Spheal",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Dewpider",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Elekid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Spheal",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Spheal",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillite",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Hatenna",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Spheal",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "normal",
+      "overcast",
+      "rain",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 45,
+       "shield": 38
+      },
+      {
+       "species": "Wailmer",
+       "sword": 45,
+       "shield": 37
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 35,
+       "shield": 28
+      },
+      {
+       "species": "Wailmer",
+       "sword": 35,
+       "shield": 27
+      },
+      {
+       "species": "Pincurchin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 30,
+       "shield": 22
+      },
+      {
+       "species": "Wailmer",
+       "sword": 29,
+       "shield": 22
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Lapras",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fish",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Basculin",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Magikarp",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Wailmer",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Gyarados",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Dhelmise",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Spheal",
+       "sword": 45,
+       "shield": 37
+      },
+      {
+       "species": "Avalugg",
+       "sword": 44,
+       "shield": 37
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Spheal",
+       "sword": 30,
+       "shield": 22
+      },
+      {
+       "species": "Avalugg",
+       "sword": 29,
+       "shield": 22
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Sneasel",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Araquanid",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Spheal",
+       "sword": 30,
+       "shield": 22
+      },
+      {
+       "species": "Avalugg",
+       "sword": 29,
+       "shield": 22
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Spheal",
+       "sword": 25,
+       "shield": 17
+      },
+      {
+       "species": "Avalugg",
+       "sword": 24,
+       "shield": 17
+      },
+      {
+       "species": "Araquanid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Pincurchin",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Spheal",
+       "sword": 30,
+       "shield": 22
+      },
+      {
+       "species": "Avalugg",
+       "sword": 29,
+       "shield": 22
+      },
+      {
+       "species": "Beartic",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 19
+      },
+      {
+       "species": "Spheal",
+       "sword": 27,
+       "shield": 20
+      },
+      {
+       "species": "Beartic",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Absol",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 32,
+       "shield": 24
+      },
+      {
+       "species": "Spheal",
+       "sword": 32,
+       "shield": 25
+      },
+      {
+       "species": "Hattrem",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 15
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Carracosta",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Walrein",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Altaria",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Walrein",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Carracosta",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Carracosta",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electivire",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Pincurchin",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Beartic",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Walrein",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Beartic",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Walrein",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 1,
+       "shield": 0,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eiscue",
+       "sword": 0,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hatterene",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Sealeo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Spheal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tirtouga",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Walrein",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "three-point-pass",
+   "name": "Three-Point Pass (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "sun",
+    "snow",
+    "blizzard",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Wooloo",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Phantump",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Dewpider",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Bronzor",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Dewpider",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Elekid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Bronzor",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magby",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Wooloo",
+       "sword": 20,
+       "shield": 20
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow",
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Vanillite",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bergmite",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Bronzor",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Hatenna",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 25,
+       "shield": 25
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Bronzong",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Dubwool",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Golurk",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Bronzong",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Phantump",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Araquanid",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Bronzong",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Bronzong",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Araquanid",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Galvantula",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Bronzong",
+       "sword": 22,
+       "shield": 22
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Druddigon",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Dubwool",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Durant",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Heatmor",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Avalugg",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Bronzong",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "blizzard"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzong",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Audino",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Avalugg",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Vanillish",
+       "sword": 4,
+       "shield": 4
+      },
+      {
+       "species": "Absol",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Bronzong",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Avalugg",
+       "sword": 29,
+       "shield": 29
+      },
+      {
+       "species": "Claydol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Golurk",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Hattrem",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal",
+      "overcast",
+      "rain",
+      "sun",
+      "snow",
+      "blizzard",
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dragapult",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Golurk",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Electivire",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Golurk",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ballimere-lake",
+   "name": "Ballimere Lake (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal",
+    "overcast",
+    "rain",
+    "thunder",
+    "sun",
+    "snow",
+    "fog"
+   ],
+   "tables": [
+    {
+     "method": "grass",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Cottonee",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Gossifleur",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Skwovet",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Yamper",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 32,
+       "shield": 32
+      },
+      {
+       "species": "Yamper",
+       "sword": 32,
+       "shield": 32
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 31,
+       "shield": 31
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Cottonee",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Dewpider",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Skwovet",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Yamper",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Dewpider",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Elekid",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Skwovet",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Yamper",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Gossifleur",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Magby",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Skwovet",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Yamper",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Vanillite",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Yamper",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 23,
+       "shield": 23
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "grass",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Hatenna",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Skwovet",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Yamper",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Mime Jr.",
+       "sword": 23,
+       "shield": 23
+      },
+      {
+       "species": "Munchlax",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "normal",
+      "overcast",
+      "rain",
+      "thunder",
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Magikarp",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Basculin",
+       "sword": 26,
+       "shield": 26
+      },
+      {
+       "species": "Anorith",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Dratini",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Relicanth",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Basculin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magikarp",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Vanillish",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Anorith",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Dratini",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Relicanth",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "tree",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 60,
+       "shield": 60
+      },
+      {
+       "species": "Greedent",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Munchlax",
+       "sword": 10,
+       "shield": 10
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Boltund",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Corvisquire",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Cottonee",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Gossifleur",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Shuckle",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Eevee",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Indeedee",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Boltund",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Linoone-Galar",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Swablu",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Morpeko",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Noivern",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Boltund",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Araquanid",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Cottonee",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Noivern",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Boltund",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Araquanid",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Galvantula",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Morpeko",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Carkol",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Skwovet",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Boltund",
+       "sword": 19,
+       "shield": 19
+      },
+      {
+       "species": "Gossifleur",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Magmar",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Shuckle",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 25,
+       "shield": 25
+      },
+      {
+       "species": "Boltund",
+       "sword": 24,
+       "shield": 24
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Vanillish",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Corvisquire",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "ow",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Skwovet",
+       "sword": 30,
+       "shield": 30
+      },
+      {
+       "species": "Boltund",
+       "sword": 29,
+       "shield": 29
+      },
+      {
+       "species": "Hattrem",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Indeedee",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "water",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Magikarp",
+       "sword": 27,
+       "shield": 27
+      },
+      {
+       "species": "Basculin",
+       "sword": 26,
+       "shield": 26
+      },
+      {
+       "species": "Anorith",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Dratini",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Relicanth",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "fish",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Barboach",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Basculin",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Magikarp",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Gyarados",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Whiscash",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Dratini",
+       "sword": 5,
+       "shield": 5
+      },
+      {
+       "species": "Feebas",
+       "sword": 5,
+       "shield": 5
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "normal"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Boltund",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Corviknight",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Indeedee",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Shuckle",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whimsicott",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "overcast"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Altaria",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Morpeko",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Noivern",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Obstagoon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "rain"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Araquanid",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Armaldo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Boltund",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dragonite",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dratini",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eldegoss",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Noivern",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Whimsicott",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "thunder"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Armaldo",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Boltund",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dragonair",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dragonite",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electabuzz",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Electivire",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Galvantula",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Morpeko",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "sun"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Eldegoss",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Magmortar",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Shuckle",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "snow"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Boltund",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Corviknight",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Cryogonal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Relicanth",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Vanilluxe",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "fog"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Anorith",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Aron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Boltund",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dragonair",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Dratini",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Greedent",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Hatterene",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Indeedee",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Mimikyu",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrantrum",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Tyrunt",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lakeside-cave",
+   "name": "Lakeside Cave (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "overcast"
+   ],
+   "tables": [
+    {
+     "method": "ow",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aron",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Zubat",
+       "sword": 20,
+       "shield": 20
+      },
+      {
+       "species": "Carbink",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Carkol",
+       "sword": 15,
+       "shield": 15
+      },
+      {
+       "species": "Ferroseed",
+       "sword": 10,
+       "shield": 10
+      },
+      {
+       "species": "Mawile",
+       "sword": 10,
+       "shield": 0
+      },
+      {
+       "species": "Sableye",
+       "sword": 0,
+       "shield": 10
+      },
+      {
+       "species": "Noivern",
+       "sword": 9,
+       "shield": 9
+      },
+      {
+       "species": "Audino",
+       "sword": 1,
+       "shield": 1
+      }
+     ]
+    },
+    {
+     "method": "fixed",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Aggron",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Coalossal",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Ferrothorn",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Lairon",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      },
+      {
+       "species": "Noivern",
+       "sword": 1,
+       "shield": 1,
+       "note": "Encontro especial no mapa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rock-peak-ruins",
+   "name": "Rock Peak Ruins (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal"
+   ],
+   "tables": [
+    {
+     "method": "static",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Regirock",
+       "sword": 1,
+       "shield": 1,
+       "level": "70",
+       "note": "Lendário das ruínas: acenda todos os painéis do chão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iceberg-ruins",
+   "name": "Iceberg Ruins (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal"
+   ],
+   "tables": [
+    {
+     "method": "static",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Regice",
+       "sword": 1,
+       "shield": 1,
+       "level": "70",
+       "note": "Lendário das ruínas: acenda todos os painéis do chão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iron-ruins",
+   "name": "Iron Ruins (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal"
+   ],
+   "tables": [
+    {
+     "method": "static",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Registeel",
+       "sword": 1,
+       "shield": 1,
+       "level": "70",
+       "note": "Lendário das ruínas: acenda todos os painéis do chão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "split-decision-ruins",
+   "name": "Split-Decision Ruins (DLC - The Crown Tundra)",
+   "group": "Crown Tundra",
+   "weathers": [
+    "normal"
+   ],
+   "tables": [
+    {
+     "method": "static",
+     "weather": [
+      "*"
+     ],
+     "place": "",
+     "encounters": [
+      {
+       "species": "Regieleki",
+       "sword": 1,
+       "shield": 1,
+       "level": "70",
+       "note": "Só dá para capturar um dos dois: Regieleki ou Regidrago"
+      },
+      {
+       "species": "Regidrago",
+       "sword": 1,
+       "shield": 1,
+       "level": "70",
+       "note": "Só dá para capturar um dos dois: Regieleki ou Regidrago"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "species": {
+  "Absol": {
+   "dex": 359,
+   "types": [
+    "Dark"
+   ],
+   "sprite": "absol",
+   "name": "Absol",
+   "i": 459
+  },
+  "Aerodactyl": {
+   "dex": 142,
+   "types": [
+    "Rock",
+    "Flying"
+   ],
+   "sprite": "aerodactyl",
+   "name": "Aerodactyl",
+   "i": 460
+  },
+  "Aggron": {
+   "dex": 306,
+   "types": [
+    "Steel",
+    "Rock"
+   ],
+   "sprite": "aggron",
+   "name": "Aggron",
+   "i": 461
+  },
+  "Altaria": {
+   "dex": 334,
+   "types": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "altaria",
+   "name": "Altaria",
+   "i": 462
+  },
+  "Amaura": {
+   "dex": 698,
+   "types": [
+    "Rock",
+    "Ice"
+   ],
+   "sprite": "amaura",
+   "name": "Amaura",
+   "i": 463
+  },
+  "Anorith": {
+   "dex": 347,
+   "types": [
+    "Rock",
+    "Bug"
+   ],
+   "sprite": "anorith",
+   "name": "Anorith",
+   "i": 464
+  },
+  "Archen": {
+   "dex": 566,
+   "types": [
+    "Rock",
+    "Flying"
+   ],
+   "sprite": "archen",
+   "name": "Archen",
+   "i": 465
+  },
+  "Armaldo": {
+   "dex": 348,
+   "types": [
+    "Rock",
+    "Bug"
+   ],
+   "sprite": "armaldo",
+   "name": "Armaldo",
+   "i": 466
+  },
+  "Aron": {
+   "dex": 304,
+   "types": [
+    "Steel",
+    "Rock"
+   ],
+   "sprite": "aron",
+   "name": "Aron",
+   "i": 467
+  },
+  "Audino": {
+   "dex": 531,
+   "types": [
+    "Normal"
+   ],
+   "sprite": "audino",
+   "name": "Audino",
+   "i": 468
+  },
+  "Aurorus": {
+   "dex": 699,
+   "types": [
+    "Rock",
+    "Ice"
+   ],
+   "sprite": "aurorus",
+   "name": "Aurorus",
+   "i": 469
+  },
+  "Bagon": {
+   "dex": 371,
+   "types": [
+    "Dragon"
+   ],
+   "sprite": "bagon",
+   "name": "Bagon",
+   "i": 470
+  },
+  "Beldum": {
+   "dex": 374,
+   "types": [
+    "Steel",
+    "Psychic"
+   ],
+   "sprite": "beldum",
+   "name": "Beldum",
+   "i": 471
+  },
+  "Calyrex": {
+   "dex": 898,
+   "types": [
+    "Psychic",
+    "Grass"
+   ],
+   "sprite": "calyrex",
+   "name": "Calyrex",
+   "i": 472
+  },
+  "Carbink": {
+   "dex": 703,
+   "types": [
+    "Rock",
+    "Fairy"
+   ],
+   "sprite": "carbink",
+   "name": "Carbink",
+   "i": 473
+  },
+  "Carracosta": {
+   "dex": 565,
+   "types": [
+    "Water",
+    "Rock"
+   ],
+   "sprite": "carracosta",
+   "name": "Carracosta",
+   "i": 474
+  },
+  "Centiskorch": {
+   "dex": 851,
+   "types": [
+    "Fire",
+    "Bug"
+   ],
+   "sprite": "centiskorch",
+   "name": "Centiskorch",
+   "i": 475
+  },
+  "Cosmog": {
+   "dex": 789,
+   "types": [
+    "Psychic"
+   ],
+   "sprite": "cosmog",
+   "name": "Cosmog",
+   "i": 476
+  },
+  "Cryogonal": {
+   "dex": 615,
+   "types": [
+    "Ice"
+   ],
+   "sprite": "cryogonal",
+   "name": "Cryogonal",
+   "i": 477
+  },
+  "Darmanitan-Galar": {
+   "dex": 555,
+   "types": [
+    "Ice"
+   ],
+   "sprite": "darmanitan-galar",
+   "name": "Darmanitan (Galar)",
+   "i": 478
+  },
+  "Dragapult": {
+   "dex": 887,
+   "types": [
+    "Dragon",
+    "Ghost"
+   ],
+   "sprite": "dragapult",
+   "name": "Dragapult",
+   "i": 479
+  },
+  "Dragonair": {
+   "dex": 148,
+   "types": [
+    "Dragon"
+   ],
+   "sprite": "dragonair",
+   "name": "Dragonair",
+   "i": 480
+  },
+  "Dragonite": {
+   "dex": 149,
+   "types": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "dragonite",
+   "name": "Dragonite",
+   "i": 481
+  },
+  "Dratini": {
+   "dex": 147,
+   "types": [
+    "Dragon"
+   ],
+   "sprite": "dratini",
+   "name": "Dratini",
+   "i": 482
+  },
+  "Electabuzz": {
+   "dex": 125,
+   "types": [
+    "Electric"
+   ],
+   "sprite": "electabuzz",
+   "name": "Electabuzz",
+   "i": 483
+  },
+  "Electivire": {
+   "dex": 466,
+   "types": [
+    "Electric"
+   ],
+   "sprite": "electivire",
+   "name": "Electivire",
+   "i": 484
+  },
+  "Elekid": {
+   "dex": 239,
+   "types": [
+    "Electric"
+   ],
+   "sprite": "elekid",
+   "name": "Elekid",
+   "i": 485
+  },
+  "Froslass": {
+   "dex": 478,
+   "types": [
+    "Ice",
+    "Ghost"
+   ],
+   "sprite": "froslass",
+   "name": "Froslass",
+   "i": 486
+  },
+  "Frosmoth": {
+   "dex": 873,
+   "types": [
+    "Ice",
+    "Bug"
+   ],
+   "sprite": "frosmoth",
+   "name": "Frosmoth",
+   "i": 487
+  },
+  "Garchomp": {
+   "dex": 445,
+   "types": [
+    "Dragon",
+    "Ground"
+   ],
+   "sprite": "garchomp",
+   "name": "Garchomp",
+   "i": 488
+  },
+  "Gible": {
+   "dex": 443,
+   "types": [
+    "Dragon",
+    "Ground"
+   ],
+   "sprite": "gible",
+   "name": "Gible",
+   "i": 489
+  },
+  "Glastrier": {
+   "dex": 896,
+   "types": [
+    "Ice"
+   ],
+   "sprite": "glastrier",
+   "name": "Glastrier",
+   "i": 490
+  },
+  "Golbat": {
+   "dex": 42,
+   "types": [
+    "Poison",
+    "Flying"
+   ],
+   "sprite": "golbat",
+   "name": "Golbat",
+   "i": 491
+  },
+  "Hydreigon": {
+   "dex": 635,
+   "types": [
+    "Dark",
+    "Dragon"
+   ],
+   "sprite": "hydreigon",
+   "name": "Hydreigon",
+   "i": 492
+  },
+  "Jynx": {
+   "dex": 124,
+   "types": [
+    "Ice",
+    "Psychic"
+   ],
+   "sprite": "jynx",
+   "name": "Jynx",
+   "i": 493
+  },
+  "Kabuto": {
+   "dex": 140,
+   "types": [
+    "Rock",
+    "Water"
+   ],
+   "sprite": "kabuto",
+   "name": "Kabuto",
+   "i": 494
+  },
+  "Kabutops": {
+   "dex": 141,
+   "types": [
+    "Rock",
+    "Water"
+   ],
+   "sprite": "kabutops",
+   "name": "Kabutops",
+   "i": 495
+  },
+  "Lairon": {
+   "dex": 305,
+   "types": [
+    "Steel",
+    "Rock"
+   ],
+   "sprite": "lairon",
+   "name": "Lairon",
+   "i": 496
+  },
+  "Lileep": {
+   "dex": 345,
+   "types": [
+    "Rock",
+    "Grass"
+   ],
+   "sprite": "lileep",
+   "name": "Lileep",
+   "i": 497
+  },
+  "Magby": {
+   "dex": 240,
+   "types": [
+    "Fire"
+   ],
+   "sprite": "magby",
+   "name": "Magby",
+   "i": 498
+  },
+  "Magmar": {
+   "dex": 126,
+   "types": [
+    "Fire"
+   ],
+   "sprite": "magmar",
+   "name": "Magmar",
+   "i": 499
+  },
+  "Magmortar": {
+   "dex": 467,
+   "types": [
+    "Fire"
+   ],
+   "sprite": "magmortar",
+   "name": "Magmortar",
+   "i": 500
+  },
+  "Mamoswine": {
+   "dex": 473,
+   "types": [
+    "Ice",
+    "Ground"
+   ],
+   "sprite": "mamoswine",
+   "name": "Mamoswine",
+   "i": 501
+  },
+  "Metagross": {
+   "dex": 376,
+   "types": [
+    "Steel",
+    "Psychic"
+   ],
+   "sprite": "metagross",
+   "name": "Metagross",
+   "i": 502
+  },
+  "Metang": {
+   "dex": 375,
+   "types": [
+    "Steel",
+    "Psychic"
+   ],
+   "sprite": "metang",
+   "name": "Metang",
+   "i": 503
+  },
+  "Milotic": {
+   "dex": 350,
+   "types": [
+    "Water"
+   ],
+   "sprite": "milotic",
+   "name": "Milotic",
+   "i": 504
+  },
+  "Nidoking": {
+   "dex": 34,
+   "types": [
+    "Poison",
+    "Ground"
+   ],
+   "sprite": "nidoking",
+   "name": "Nidoking",
+   "i": 505
+  },
+  "Nidoqueen": {
+   "dex": 31,
+   "types": [
+    "Poison",
+    "Ground"
+   ],
+   "sprite": "nidoqueen",
+   "name": "Nidoqueen",
+   "i": 506
+  },
+  "Nidoran-F": {
+   "dex": 29,
+   "types": [
+    "Poison"
+   ],
+   "sprite": "nidoran-f",
+   "name": "Nidoran♀",
+   "i": 507
+  },
+  "Nidoran-M": {
+   "dex": 32,
+   "types": [
+    "Poison"
+   ],
+   "sprite": "nidoran-m",
+   "name": "Nidoran♂",
+   "i": 508
+  },
+  "Nidorina": {
+   "dex": 30,
+   "types": [
+    "Poison"
+   ],
+   "sprite": "nidorina",
+   "name": "Nidorina",
+   "i": 509
+  },
+  "Nidorino": {
+   "dex": 33,
+   "types": [
+    "Poison"
+   ],
+   "sprite": "nidorino",
+   "name": "Nidorino",
+   "i": 510
+  },
+  "Omanyte": {
+   "dex": 138,
+   "types": [
+    "Rock",
+    "Water"
+   ],
+   "sprite": "omanyte",
+   "name": "Omanyte",
+   "i": 511
+  },
+  "Omastar": {
+   "dex": 139,
+   "types": [
+    "Rock",
+    "Water"
+   ],
+   "sprite": "omastar",
+   "name": "Omastar",
+   "i": 512
+  },
+  "Polteageist": {
+   "dex": 855,
+   "types": [
+    "Ghost"
+   ],
+   "sprite": "polteageist",
+   "name": "Polteageist",
+   "i": 513
+  },
+  "Rapidash-Galar": {
+   "dex": 78,
+   "types": [
+    "Psychic",
+    "Fairy"
+   ],
+   "sprite": "rapidash-galar",
+   "name": "Rapidash (Galar)",
+   "i": 514
+  },
+  "Regice": {
+   "dex": 378,
+   "types": [
+    "Ice"
+   ],
+   "sprite": "regice",
+   "name": "Regice",
+   "i": 515
+  },
+  "Regidrago": {
+   "dex": 895,
+   "types": [
+    "Dragon"
+   ],
+   "sprite": "regidrago",
+   "name": "Regidrago",
+   "i": 516
+  },
+  "Regieleki": {
+   "dex": 894,
+   "types": [
+    "Electric"
+   ],
+   "sprite": "regieleki",
+   "name": "Regieleki",
+   "i": 517
+  },
+  "Regirock": {
+   "dex": 377,
+   "types": [
+    "Rock"
+   ],
+   "sprite": "regirock",
+   "name": "Regirock",
+   "i": 518
+  },
+  "Registeel": {
+   "dex": 379,
+   "types": [
+    "Steel"
+   ],
+   "sprite": "registeel",
+   "name": "Registeel",
+   "i": 519
+  },
+  "Relicanth": {
+   "dex": 369,
+   "types": [
+    "Water",
+    "Rock"
+   ],
+   "sprite": "relicanth",
+   "name": "Relicanth",
+   "i": 520
+  },
+  "Salamence": {
+   "dex": 373,
+   "types": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "salamence",
+   "name": "Salamence",
+   "i": 521
+  },
+  "Sealeo": {
+   "dex": 364,
+   "types": [
+    "Ice",
+    "Water"
+   ],
+   "sprite": "sealeo",
+   "name": "Sealeo",
+   "i": 522
+  },
+  "Smoochum": {
+   "dex": 238,
+   "types": [
+    "Ice",
+    "Psychic"
+   ],
+   "sprite": "smoochum",
+   "name": "Smoochum",
+   "i": 523
+  },
+  "Spectrier": {
+   "dex": 897,
+   "types": [
+    "Ghost"
+   ],
+   "sprite": "spectrier",
+   "name": "Spectrier",
+   "i": 524
+  },
+  "Spheal": {
+   "dex": 363,
+   "types": [
+    "Ice",
+    "Water"
+   ],
+   "sprite": "spheal",
+   "name": "Spheal",
+   "i": 525
+  },
+  "Swablu": {
+   "dex": 333,
+   "types": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "swablu",
+   "name": "Swablu",
+   "i": 526
+  },
+  "Tirtouga": {
+   "dex": 564,
+   "types": [
+    "Water",
+    "Rock"
+   ],
+   "sprite": "tirtouga",
+   "name": "Tirtouga",
+   "i": 527
+  },
+  "Trevenant": {
+   "dex": 709,
+   "types": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "trevenant",
+   "name": "Trevenant",
+   "i": 528
+  },
+  "Tyrantrum": {
+   "dex": 697,
+   "types": [
+    "Rock",
+    "Dragon"
+   ],
+   "sprite": "tyrantrum",
+   "name": "Tyrantrum",
+   "i": 529
+  },
+  "Tyrunt": {
+   "dex": 696,
+   "types": [
+    "Rock",
+    "Dragon"
+   ],
+   "sprite": "tyrunt",
+   "name": "Tyrunt",
+   "i": 530
+  },
+  "Walrein": {
+   "dex": 365,
+   "types": [
+    "Ice",
+    "Water"
+   ],
+   "sprite": "walrein",
+   "name": "Walrein",
+   "i": 531
+  },
+  "Whimsicott": {
+   "dex": 547,
+   "types": [
+    "Grass",
+    "Fairy"
+   ],
+   "sprite": "whimsicott",
+   "name": "Whimsicott",
+   "i": 532
+  },
+  "Zubat": {
+   "dex": 41,
+   "types": [
+    "Poison",
+    "Flying"
+   ],
+   "sprite": "zubat",
+   "name": "Zubat",
+   "i": 533
+  }
+ }
+}
