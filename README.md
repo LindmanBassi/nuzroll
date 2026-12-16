@@ -5,6 +5,8 @@
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?logo=springboot&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-deploy-2496ED?logo=docker&logoColor=white)
 
+**🌐 [Abrir o Nuzroll](https://nuzroll.lindmandev.com)**
+
 O **Nuzroll** é um site que sorteia qual Pokémon capturar em cada área de **Pokémon Sword/Shield** e **Scarlet/Violet**, para quem joga **Nuzlocke**. Nos jogos atuais os Pokémon ficam visíveis no mapa, então a regra clássica do "primeiro encontro da rota" perdeu a aleatoriedade. O Nuzroll devolve essa aleatoriedade com uma roleta em que cada fatia tem o tamanho da chance real de encontrar aquele Pokémon.
 
 O backend é em **Java 21 e Spring Boot**: os dados de encontros de cada jogo são carregados de um JSON no startup e mantidos em memória, e a regra do sorteio fica em um service testado contra casos calculados à mão. O frontend é HTML, CSS e JavaScript puro, servido pela própria aplicação.
@@ -42,7 +44,7 @@ O backend é em **Java 21 e Spring Boot**: os dados de encontros de cada jogo s�
 - [x] Testes unitários e de integração com MockMvc
 - [x] CI com GitHub Actions
 - [x] Imagem Docker
-- [ ] Deploy em produção
+- [x] Deploy em produção
 - [ ] Dupes clause automática e runs salvas (PostgreSQL, Spring Data JPA e Flyway)
 - [x] DLCs do Scarlet/Violet: The Teal Mask e The Indigo Disk
 - [x] DLCs do Sword/Shield: The Isle of Armor e The Crown Tundra
@@ -250,10 +252,24 @@ A imagem é construída em duas etapas (build com JDK e execução com JRE) e ro
 
 ## 🌐 Deploy
 
-- A aplicação roda em container atrás de um proxy reverso com HTTPS. O Spring lê os cabeçalhos `X-Forwarded-*` (`server.forward-headers-strategy=framework`).
+Produção roda em uma VPS, em um único container descrito em [`deploy/docker-compose.yml`](deploy/docker-compose.yml): a imagem `nuzroll`, na rede do proxy reverso, sem portas publicadas e com limite de 512 MB de memória. A Cloudflare atende em HTTPS em [nuzroll.lindmandev.com](https://nuzroll.lindmandev.com).
+
+- A aplicação roda atrás de um proxy reverso. O Spring lê os cabeçalhos `X-Forwarded-*` (`server.forward-headers-strategy=framework`).
 - Health check em `/actuator/health`, o único endpoint do Actuator exposto.
 - Respostas comprimidas com gzip.
 - CSS, JS e sprites com cache de um ano. O `index.html` é sempre revalidado e referencia CSS e JS com `?v=N`, que muda a cada nova versão.
+
+Publicar uma versão (no PC, com `docker login` feito):
+
+```powershell
+./deploy/publicar.ps1 -Usuario <usuario-docker-hub> -Versao 1.0.0
+```
+
+Atualizar na VPS (`/opt/stacks/nuzroll`):
+
+```bash
+docker compose pull && docker compose up -d
+```
 
 ---
 

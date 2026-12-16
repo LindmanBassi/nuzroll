@@ -1,0 +1,12 @@
+services:
+  nuzroll:
+    image: ${DOCKERHUB_USUARIO:-lindmandev}/nuzroll:${NUZROLL_VERSAO:-latest}
+    container_name: nuzroll
+    restart: unless-stopped
+    mem_limit: 512m
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
